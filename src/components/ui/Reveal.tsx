@@ -18,8 +18,8 @@ type RevealProps = {
 const offsets: Record<Direction, { x?: number; y?: number }> = {
   up: { y: 32 },
   down: { y: -32 },
-  left: { x: 40 },
-  right: { x: -40 },
+  left: { y: 32 },
+  right: { y: 32 },
   none: {},
 };
 

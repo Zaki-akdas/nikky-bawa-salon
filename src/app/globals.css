@@ -25,6 +25,7 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    overflow-x: hidden;
   }
 
   body {
@@ -32,6 +33,7 @@
     text-rendering: optimizeLegibility;
     -webkit-tap-highlight-color: transparent;
     overflow-x: hidden;
+    width: 100%;
   }
 
   img, video {
