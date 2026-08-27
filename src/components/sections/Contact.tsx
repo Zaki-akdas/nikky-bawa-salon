@@ -79,7 +79,7 @@ export default function Contact() {
               </div>
             </div>
 
-            <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-3">
+            <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-3 sm:gap-3.5">
               <a
                 href={site.directionsUrl}
                 target="_blank"

@@ -24,7 +24,7 @@ export default function Bridal() {
       {/* Watermark */}
       <span
         aria-hidden="true"
-        className="text-outline-gold pointer-events-none absolute -top-6 right-0 hidden font-serif text-[220px] italic select-none lg:block"
+        className="text-outline-gold pointer-events-none absolute -top-6 right-0 hidden font-serif text-[220px] italic select-none xl:block"
       >
         Bride
       </span>
@@ -95,7 +95,7 @@ export default function Bridal() {
         </div>
 
         {/* Collage */}
-        <Reveal direction="left" className="relative mx-auto w-full max-w-[500px]">
+        <Reveal direction="left" className="relative mx-auto w-full max-w-[340px] px-6 sm:px-0 sm:max-w-[500px]">
           <div className="relative overflow-hidden rounded-t-[999px] rounded-b-2xl">
             <img
               src="/images/sig-bridal.jpg"
@@ -105,7 +105,7 @@ export default function Bridal() {
               className="aspect-[3/4] w-full object-cover transition-transform duration-[1.6s] ease-out hover:scale-105"
             />
           </div>
-          <div className="absolute -bottom-8 -left-4 w-36 overflow-hidden rounded-2xl border-4 border-espresso shadow-[0_24px_50px_-24px_rgba(0,0,0,0.6)] sm:-left-10 sm:w-48">
+          <div className="absolute -bottom-6 -left-2 w-28 overflow-hidden rounded-2xl border-2 border-espresso shadow-[0_24px_50px_-24px_rgba(0,0,0,0.6)] sm:-left-10 sm:w-48 sm:border-4">
             <img
               src="/images/sig-styling.jpg"
               alt="Elegant bridal hair styling being finished"
@@ -114,7 +114,7 @@ export default function Bridal() {
               className="aspect-[3/4] w-full object-cover transition-transform duration-[1.4s] hover:scale-110"
             />
           </div>
-          <div className="absolute -top-6 -right-2 w-28 overflow-hidden rounded-2xl border-4 border-espresso shadow-[0_24px_50px_-24px_rgba(0,0,0,0.6)] sm:-right-6 sm:w-36">
+          <div className="absolute -top-4 -right-1 w-20 overflow-hidden rounded-2xl border-2 border-espresso shadow-[0_24px_50px_-24px_rgba(0,0,0,0.6)] sm:-right-6 sm:w-36 sm:border-4">
             <img
               src="/images/sig-beauty.jpg"
               alt="Pre-bridal luxury facial treatment"

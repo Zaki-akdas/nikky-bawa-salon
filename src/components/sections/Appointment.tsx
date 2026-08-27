@@ -96,10 +96,10 @@ export default function Appointment() {
         <Reveal>
           <div className="grid overflow-hidden rounded-3xl border border-charcoal/10 shadow-[0_40px_90px_-50px_rgba(34,29,25,0.45)] lg:grid-cols-[1fr_1.15fr]">
             {/* Left — reassurance panel */}
-            <div className="relative flex flex-col justify-between overflow-hidden bg-charcoal p-9 text-ivory md:p-12">
+            <div className="relative flex flex-col justify-between overflow-hidden bg-charcoal p-7 text-ivory sm:p-9 md:p-12">
               <span
                 aria-hidden="true"
-                className="text-outline-gold pointer-events-none absolute -right-8 -bottom-10 font-serif text-[170px] italic select-none"
+                className="text-outline-gold pointer-events-none absolute -right-8 -bottom-10 font-serif text-[100px] sm:text-[170px] italic select-none"
               >
                 NB
               </span>
@@ -121,7 +121,7 @@ export default function Appointment() {
                 </p>
               </div>
 
-              <div className="relative mt-10 space-y-4">
+              <div className="relative mt-8 space-y-3 sm:mt-10 sm:space-y-4">
                 {[
                   "One-on-one consultation with your stylist",
                   "Services tailored to your hair, skin & occasion",

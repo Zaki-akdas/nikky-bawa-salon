@@ -66,7 +66,7 @@ export default function Signature() {
           {signatureServices.map((service) => (
             <article
               key={service.index}
-              className="group relative aspect-[3/4] w-[78vw] shrink-0 snap-start overflow-hidden rounded-2xl sm:w-[380px] lg:w-[420px]"
+              className="group relative aspect-[3/4] w-[70vw] shrink-0 snap-start overflow-hidden rounded-xl sm:w-[380px] sm:rounded-2xl lg:w-[420px]"
             >
               <img
                 src={service.image}

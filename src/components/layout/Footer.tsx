@@ -8,7 +8,7 @@ import { navLinks, serviceCategories, site } from "@/data/site";
 export default function Footer() {
   return (
     <footer className="bg-charcoal text-ivory/75">
-      <div className="mx-auto grid max-w-7xl gap-12 px-5 py-16 sm:px-8 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr] lg:gap-10">
+      <div className="mx-auto grid max-w-7xl gap-8 px-5 py-12 sm:gap-12 sm:px-8 sm:py-16 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr] lg:gap-10">
         {/* Brand */}
         <div>
           <p className="font-serif text-2xl tracking-[0.14em] text-ivory">
@@ -120,7 +120,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-ivory/10">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-5 py-6 text-xs text-ivory/40 sm:flex-row sm:px-8">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-5 py-5 text-[10px] text-ivory/40 sm:flex-row sm:gap-3 sm:px-8 sm:py-6 sm:text-xs">
           <p>
             © 2026 {site.name}. All Rights Reserved.
           </p>

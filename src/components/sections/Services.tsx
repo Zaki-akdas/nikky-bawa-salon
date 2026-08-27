@@ -22,7 +22,7 @@ export default function Services() {
         <div className="mt-16 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
           {serviceCategories.map((category, i) => (
             <Reveal key={category.id} delay={i * 0.12} className="h-full">
-              <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-charcoal/10 bg-white transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_30px_60px_-30px_rgba(34,29,25,0.35)]">
+              <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-charcoal/10 bg-white transition-all duration-500 sm:hover:-translate-y-2 sm:hover:shadow-[0_30px_60px_-30px_rgba(34,29,25,0.35)]">
                 <div className="relative h-48 overflow-hidden">
                   <img
                     src={category.image}

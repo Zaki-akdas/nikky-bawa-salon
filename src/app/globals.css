@@ -31,6 +31,12 @@
     @apply bg-ivory font-sans text-charcoal antialiased;
     text-rendering: optimizeLegibility;
     -webkit-tap-highlight-color: transparent;
+    overflow-x: hidden;
+  }
+
+  img, video {
+    max-width: 100%;
+    height: auto;
   }
 
   ::selection {

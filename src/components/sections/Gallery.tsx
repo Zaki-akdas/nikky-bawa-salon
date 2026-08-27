@@ -105,7 +105,7 @@ export default function Gallery() {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, ease: EASE }}
-          className="mt-12 columns-2 gap-5 md:columns-3"
+          className="mt-12 columns-1 gap-4 sm:columns-2 sm:gap-5 md:columns-3"
         >
           {filtered.map((item, i) => (
             <button

@@ -33,7 +33,7 @@ export default function Testimonials() {
     <section className="relative overflow-hidden bg-charcoal py-16 text-ivory sm:py-20 md:py-32">
       <span
         aria-hidden="true"
-        className="text-outline-gold pointer-events-none absolute top-8 left-1/2 -translate-x-1/2 font-serif text-[180px] italic select-none"
+        className="text-outline-gold pointer-events-none absolute top-8 left-1/2 -translate-x-1/2 font-serif text-[100px] sm:text-[180px] italic select-none"
       >
         &ldquo;
       </span>

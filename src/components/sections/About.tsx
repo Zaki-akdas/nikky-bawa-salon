@@ -15,7 +15,7 @@ export default function About() {
     <section id="about" className="overflow-hidden bg-ivory py-16 sm:py-20 md:py-32">
       <div className="mx-auto grid max-w-7xl items-center gap-16 px-5 sm:px-8 lg:grid-cols-2 lg:gap-20">
         {/* Imagery */}
-        <Reveal direction="right" className="relative mx-auto w-full max-w-[520px]">
+        <Reveal direction="right" className="relative mx-auto w-full max-w-[420px] sm:max-w-[520px]">
           {/* Offset gold frame */}
           <div
             aria-hidden="true"

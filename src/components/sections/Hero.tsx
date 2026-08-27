@@ -86,7 +86,7 @@ export default function Hero() {
             Serving Bhopal Since 1982
           </motion.p>
 
-          <h1 className="mt-7 font-serif text-[13.5vw] leading-[1.04] text-ivory sm:text-7xl lg:text-[86px]">
+          <h1 className="mt-7 font-serif text-[clamp(2.2rem,13.5vw,5.4rem)] leading-[1.04] text-ivory sm:text-7xl lg:text-[86px]">
             <span className="block overflow-hidden pb-1">
               <motion.span
                 className="block"
@@ -113,13 +113,13 @@ export default function Hero() {
             initial={{ opacity: 0, y: 22 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.9, duration: 0.9, ease: EASE }}
-            className="mt-6 max-w-xl text-[15px] leading-relaxed font-light text-ivory/75 md:text-lg"
+            className="mt-6 max-w-xl text-sm leading-relaxed font-light text-ivory/75 sm:text-[15px] md:text-lg"
           >
             Where timeless beauty meets modern salon artistry. Experience premium
             hair, beauty and bridal services at Nikky Bawa Ladies Salon, Bhopal.
           </motion.p>
 
-          <div className="mt-9 flex flex-wrap items-center gap-4">
+          <div className="mt-7 flex flex-col gap-3 sm:mt-9 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
             <motion.a
               href="#appointment"
               className="btn btn-gold"

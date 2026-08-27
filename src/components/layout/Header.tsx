@@ -144,7 +144,7 @@ export default function Header() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.4, ease: EASE }}
-            className="fixed inset-0 -z-10 flex flex-col justify-between bg-charcoal px-8 pt-36 pb-12 lg:hidden"
+            className="fixed inset-0 -z-10 flex flex-col justify-between bg-charcoal px-6 pt-32 pb-10 sm:px-8 sm:pt-36 sm:pb-12 lg:hidden"
           >
             <nav aria-label="Mobile">
               <ul className="space-y-1">
@@ -158,12 +158,12 @@ export default function Header() {
                     <a
                       href={link.href}
                       onClick={() => setOpen(false)}
-                      className="group flex items-baseline gap-4 border-b border-ivory/10 py-4"
+                      className="group flex items-baseline gap-4 border-b border-ivory/10 py-3 sm:py-4"
                     >
                       <span className="font-serif text-xs text-gold italic">
                         0{i + 1}
                       </span>
-                      <span className="font-serif text-3xl text-ivory transition-colors group-hover:text-gold-light">
+                      <span className="font-serif text-2xl sm:text-3xl text-ivory transition-colors group-hover:text-gold-light">
                         {link.label}
                       </span>
                     </a>

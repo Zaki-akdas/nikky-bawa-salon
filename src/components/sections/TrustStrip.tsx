@@ -15,8 +15,9 @@ export default function TrustStrip() {
             key={stat.label}
             delay={i * 0.1}
             className={
-              "border-charcoal/10 px-6 py-10 text-center max-lg:odd:border-r lg:border-r lg:px-8 lg:py-12 " +
-              (i >= 2 ? "max-lg:border-t " : "") +
+              "px-4 py-8 text-center sm:px-6 sm:py-10 lg:px-8 lg:py-12 " +
+              (i % 2 === 0 ? "border-r border-charcoal/10 " : "") +
+              (i >= 2 ? "border-t border-charcoal/10 " : "") +
               (i === stats.length - 1 ? "lg:border-r-0" : "")
             }
           >

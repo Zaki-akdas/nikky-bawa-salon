@@ -19,7 +19,7 @@ export default function Offers() {
           description="Seasonal packages and in-salon specials. Details and pricing are shared personally — enquire and we'll put together the right package for you."
         />
 
-        <div className="mt-16 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+        <div className="mt-12 grid gap-4 sm:mt-16 sm:gap-6 md:grid-cols-2 xl:grid-cols-4">
           {offers.map((offer, i) => (
             <Reveal key={offer.title} delay={i * 0.1} className="h-full">
               <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-charcoal/10 bg-white p-7 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_30px_60px_-30px_rgba(34,29,25,0.35)]">
